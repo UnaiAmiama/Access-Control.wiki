@@ -79,7 +79,7 @@ Any pin from D2 to D13 can be used to connect the program.
 
 The LEDs and the buzzer will be responsible for indicating whether access is correct or incorrect. We will use a green LED and a red one for this purpose, in addition to a buzzer.
 
-As explained in the Basic Operation section, if the card's UID is registered and correct, the green LED will light up for 3 seconds and the buzzer will sound once. Otherwise, the red LED will light up for 3 seconds and the buzzer will sound twice.
+As explained in the Basic Operation section, if the card's UID is registered and correct, the green LED will light up for 1,5 seconds and the buzzer will sound once. Otherwise, the red LED will light up for 1,5 seconds and the buzzer will sound twice.
 
 The LED diode has two polarized legs. The negative part, usually represented by a shorter leg or a flat side (or both), is connected to ground or GND. The positive part, represented by a longer leg or the rounded side (or both), is connected to 5V. Programming this LED is quite simple. It only has two states: on or off, which is equivalent to 1 or 0.
 

@@ -296,19 +296,19 @@ void loop() {
 
 ## 9. ESP32-WROOM-32  
 
-El **ESP32-WROOM-32** es un módulo basado en el microcontrolador ESP32 de Espressif Systems. Es altamente utilizado para proyectos IoT. Es un chip versátil con capacidades integradas de Wi-Fi y Bluetooth, lo que lo hace ideal para una variedad de aplicaciones conectadas.
+The ESP32-WROOM-32 is a module based on the ESP32 microcontroller from Espressif Systems. It is widely used for IoT projects. This versatile chip has integrated Wi-Fi and Bluetooth capabilities, making it ideal for a variety of connected applications.
 
-- **Voltaje**: 3.3V
-- **GPIOs**: 34 pines de I/O digital, 15 canales PWM, ADC de 12 bits
-- **Memoria**: 4MB de memoria flash
-- **Comunicación**: Wi-Fi, Bluetooth, SPI, I2C, UART, y más.
+- **Voltage**: 3.3V
+- **GPIOs**: 34 digital I/O pins, 15 PWM channels, 12-bit ADC
+- **Memory**: 4MB Flash memory
+- **Communication**: Wi-Fi, Bluetooth, SPI, I2C, UART, and more.
 
 ### 9.2. Connectivity  
 
-- **Procesador**: CPU dual-core Xtensa LX6 de 32 bits.
-- **Velocidad de reloj**: Hasta 240 MHz.
-- **RAM**: 520 KB SRAM.
-- **Memoria flash**: Típicamente 4 MB (aunque hay versiones con 8 MB o más).
+- **CPU**: Dual-core 32-bit Xtensa LX6 CPU  
+- **Clock Speed**: Up to 240 MHz  
+- **RAM**: 520 KB SRAM  
+- **Flash Memory**: Typically 4MB (although there are versions with 8MB or more).
 
 ### 9.3. Peripheral Interfaces  
 

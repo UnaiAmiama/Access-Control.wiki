@@ -138,14 +138,14 @@ It is commonly used for access control systems, contactless payments, inventory 
 
 ![RC522 RFID Card Reader Pinout](https://microcontrollerslab.com/wp-content/uploads/2020/01/RC522-RFID-CARD-READERS-Pinout.png)
 
-In the SS pin, we will connect the digital input.
-The SCK pin will be connected to the Arduino Clock.
-In MOSI, we connect the SPI Master Out Slave In from the Arduino.
-In MISO, we connect the SPI Master In Slave Out from the Arduino.
-The IRQ pin will remain empty.
-GND will be connected to ground.
-The RST pin, as its name implies, is a reset. It will be connected to any digital input on the Arduino.
-Finally, VCC will be connected to the power supply.
+Pin Explanation:
+VCC → 3.3V → The MFRC522 module operates at 3.3V. Connecting it to 5V may damage it.
+GND → GND → Common ground between Arduino and the RFID module.
+RST → 9 → Reset pin, defined in the code.
+SDA (SS) → 10 → SPI Slave Select (SS) pin.
+SCK → 13 → SPI Clock.
+MOSI → 11 → Data sent from Arduino to the RFID module.
+MISO → 12 → Data sent from the RFID module to Arduino.
 
 **IMPORTANT:** Do not connect 5V, only the 3.3V signal from the Arduino. Otherwise, you could damage the module.
 
